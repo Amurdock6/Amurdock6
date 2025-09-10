@@ -12,9 +12,10 @@
 - 💬 Ask me about JavaScript or anything tech-related.
 - 📫 How to reach me: <a href="mailto:alexanderrmurdock@gmail.com">Email</a>
 
+<!--
 <h2>GitHub Stats:</h2>
 
-![enter image description here](https://github-readme-stats.vercel.app/api?username=Amurdock6&&show_icons=true&theme=midnight-purple)
+![enter image description here](https://github-readme-stats.vercel.app/api?username=Amurdock6&&show_icons=true&theme=midnight-purple) -->
 
 ![My Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Amurdock6&layout=compact&theme=midnight-purple)
 <h2> 💻Tech Stack</h2>
