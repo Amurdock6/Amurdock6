@@ -1,36 +1,43 @@
-<h2>Hi there, I'm <a href="https://amurdock6.github.io/">Alex Murdock</a>👋</h2>
-<!--
-**Amurdock6/Amurdock6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: 
--->
 
-- 🔭 I’m currently developing a all in one automotive Digital Dash for Android.
-- 🌱 I’m currently learning Kotlin and AI powered Development.
-- 💬 Ask me about JavaScript or anything tech-related.
-- 📫 How to reach me: <a href="mailto:alexanderrmurdock@gmail.com">Email</a>
+# Hi, I'm Alex Murdock 👋
 
-<!--
-<h2>GitHub Stats:</h2>
+**Software Development Engineer II | Full-Stack Development | Automotive & Embedded Systems**
 
-![enter image description here](https://github-readme-stats.vercel.app/api?username=Amurdock6&&show_icons=true&theme=midnight-purple) -->
+I'm a software engineer based in Salt Lake City, Utah, working at University of Utah Health. My professional work focuses on enterprise automation, systems integration, REST APIs, and IT operations.
 
-![My Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Amurdock6&layout=compact&theme=midnight-purple)
-<h2> 💻Tech Stack</h2>
+Outside of work, I build software and hardware for automotive applications, from real-time vehicle telemetry to custom electronics and diagnostics.
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Express](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Node.js](https://img.shields.io/badge/node.js-%236DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-%234479A1.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%2300C7B7.svg?style=for-the-badge&logo=netlify&logoColor=white)
-![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+I enjoy solving problems that sit at the intersection of software, hardware, and real-world systems.
+
+[Portfolio](https://amurdock6.github.io/) · [LinkedIn](https://www.linkedin.com/in/alex-murdock/)
+
+## Current Projects
+
+| Project | Description |
+| --- | --- |
+| Automotive Digital Dash | Customizable Android dashboard with live OBD-II telemetry, vehicle diagnostics, data logging, and external sensor integration. |
+| VQ37VHR 350Z Engineering | ECU integration, CAN bus communication, diagnostic tooling, and systematic validation for a VQ37VHR-swapped Nissan 350Z. |
+| Automotive E-commerce | Security-focused storefront using modern web technologies, serverless infrastructure, and hosted payments. |
+| [E46 Finder](https://github.com/Amurdock6/e46-finder) | Full-stack application for discovering and tracking BMW E46 listings through automated web scraping. |
+
+Some of my active projects are maintained in private repositories.
+
+## Technical Toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Languages | JavaScript, TypeScript, Python, Kotlin, Java, C, C++, C#, SQL |
+| Web & Backend | React, Node.js, Express, Astro, REST APIs, MongoDB |
+| Enterprise | ServiceNow, CMDB, ITOM, workflow automation, systems integration |
+| Mobile & Embedded | Android, Raspberry Pi, OBD-II, CAN bus, Bluetooth, hardware sensor integration |
+| Infrastructure & Tooling | Git, GitHub, Cloudflare, AWS, Postman, automated testing |
+
+## Public Projects
+
+- [E46 Finder](https://github.com/Amurdock6/e46-finder) — Automotive listing discovery and aggregation.
+- [Oil Temperature Daemon](https://github.com/Amurdock6/oil_temp_daemon) — C++ software for reading an automotive oil temperature sensor on a Raspberry Pi.
+- [Raspberry Pi Android Shutdown Script](https://github.com/Amurdock6/Raspberry-Pi-4-Android-Shut-Down-Script) — Shutdown utility developed for an Android-based Raspberry Pi setup.
+
+## Interests
+
+Software architecture · Backend engineering · Automation · Embedded systems · Automotive electronics · Diagnostics and reverse engineering · AI-assisted development
