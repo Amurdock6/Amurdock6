@@ -3,7 +3,7 @@
 
 **Software Development Engineer II | Full-Stack Development | Automotive & Embedded Systems**
 
-I'm a software engineer based in Salt Lake City, Utah, working at University of Utah Health. My professional work focuses on enterprise automation, systems integration, REST APIs, and IT operations.
+I'm a software engineer based in Salt Lake City, Utah, working at University of Utah. My professional work focuses on enterprise automation, systems integration, REST APIs, and IT operations.
 
 Outside of work, I build software and hardware for automotive applications, from real-time vehicle telemetry to custom electronics and diagnostics.
 
