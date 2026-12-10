@@ -16,14 +16,13 @@ Building cool things with software, hardware, and everything in between.
 
 ## ⚡ What I'm Building
 
-- 👕 **StyleStreak** — Award-winning AI-powered wardrobe, outfit planning, and intelligent trip packing app. 🏆
-- 🏎️ **AndroidRaceDash** — Real-time vehicle telemetry and customizable digital dashboards.
-- 🔧 **VQ37 350Z Engineering** — ECU research, CAN bus, and automotive reverse engineering.
-- ⚙️ **Protocol Garage** — Modern automotive e-commerce and serverless architecture.
+- 👕 **StyleStreak** - Award-winning AI-powered wardrobe, outfit planning, and intelligent trip packing app. 🏆
+- ⚙️ **Protocol Garage** - Modern automotive e-commerce and serverless architecture.
+- 🏎️ **AndroidRaceDash** - Real-time vehicle telemetry and customizable digital dashboards.
+- 🔧 **VQ37VHR 350Z Engineering** - CAN bus, ECU research, and automotive reverse engineering.
 
 
 ## 🛠️ Tech Stack
-
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=js,ts,py,kotlin,cpp,c,cs,java,react,nodejs,astro,express,mongodb,postgres,androidstudio,raspberrypi,cloudflare,aws,git,github&perline=10" />
@@ -41,10 +40,10 @@ Building cool things with software, hardware, and everything in between.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Amurdock6&theme=tokyo-night&hide_border=true&area=true"/>
+<!-- <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Amurdock6&theme=tokyo-night&hide_border=true&area=true"/> -->
 
-**Always building. Always tinkering.**
+<img src="https://skillicons.dev/icons?i=ts,js,py,kotlin,cpp,c,cs,java,react,firebase,nodejs,astro,express,mongodb,androidstudio,raspberrypi,cloudflare,aws,git,github&perline=10" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:2563eb,100:9333ea&height=100&section=footer"/>
+
 
 </div>
