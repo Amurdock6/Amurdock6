@@ -49,7 +49,6 @@ Building cool things with software, hardware, and everything in between.
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-24292E?style=for-the-badge&logo=githubcopilot&logoColor=white)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-7C3AED?style=for-the-badge)
 
 **Agentic Engineering · AI-Assisted Development · Prompt Engineering**  
