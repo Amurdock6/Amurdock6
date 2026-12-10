@@ -1,43 +1,50 @@
 
-# Hi, I'm Alex Murdock 👋
+<div align="center">
 
-**Software Development Engineer II | Full-Stack Development | Automotive & Embedded Systems**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:2563eb,100:9333ea&height=200&section=header&text=Alex%20Murdock&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
 
-I'm a software engineer based in Salt Lake City, Utah, working at University of Utah. My professional work focuses on enterprise automation, systems integration, REST APIs, and IT operations.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=818CF8&center=true&vCenter=true&width=600&lines=Software+Development+Engineer+II;Full-Stack+Developer;Automotive+%26+Embedded+Systems;Always+Building+Something)](https://git.io/typing-svg)
 
-Outside of work, I build software and hardware for automotive applications, from real-time vehicle telemetry to custom electronics and diagnostics.
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amurdock6.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alex-murdock/)
 
-I enjoy solving problems that sit at the intersection of software, hardware, and real-world systems.
+**Software Engineer II @ University of Utah Health**
 
-[Portfolio](https://amurdock6.github.io/) · [LinkedIn](https://www.linkedin.com/in/alex-murdock/)
+Building cool things with software, hardware, and everything in between.
 
-## Current Projects
+</div>
 
-| Project | Description |
-| --- | --- |
-| Automotive Digital Dash | Customizable Android dashboard with live OBD-II telemetry, vehicle diagnostics, data logging, and external sensor integration. |
-| VQ37VHR 350Z Engineering | ECU integration, CAN bus communication, diagnostic tooling, and systematic validation for a VQ37VHR-swapped Nissan 350Z. |
-| Automotive E-commerce | Security-focused storefront using modern web technologies, serverless infrastructure, and hosted payments. |
-| [E46 Finder](https://github.com/Amurdock6/e46-finder) | Full-stack application for discovering and tracking BMW E46 listings through automated web scraping. |
+## ⚡ What I'm Building
 
-Some of my active projects are maintained in private repositories.
+- 👕 **StyleStreak** — Award-winning AI-powered wardrobe, outfit planning, and intelligent trip packing app. 🏆
+- 🏎️ **AndroidRaceDash** — Real-time vehicle telemetry and customizable digital dashboards.
+- 🔧 **VQ37 350Z Engineering** — ECU research, CAN bus, and automotive reverse engineering.
+- ⚙️ **Protocol Garage** — Modern automotive e-commerce and serverless architecture.
 
-## Technical Toolkit
 
-| Area | Technologies |
-| --- | --- |
-| Languages | JavaScript, TypeScript, Python, Kotlin, Java, C, C++, C#, SQL |
-| Web & Backend | React, Node.js, Express, Astro, REST APIs, MongoDB |
-| Enterprise | ServiceNow, CMDB, ITOM, workflow automation, systems integration |
-| Mobile & Embedded | Android, Raspberry Pi, OBD-II, CAN bus, Bluetooth, hardware sensor integration |
-| Infrastructure & Tooling | Git, GitHub, Cloudflare, AWS, Postman, automated testing |
+## 🛠️ Tech Stack
 
-## Public Projects
+<div align="center">
 
-- [E46 Finder](https://github.com/Amurdock6/e46-finder) — Automotive listing discovery and aggregation.
-- [Oil Temperature Daemon](https://github.com/Amurdock6/oil_temp_daemon) — C++ software for reading an automotive oil temperature sensor on a Raspberry Pi.
-- [Raspberry Pi Android Shutdown Script](https://github.com/Amurdock6/Raspberry-Pi-4-Android-Shut-Down-Script) — Shutdown utility developed for an Android-based Raspberry Pi setup.
+<img src="https://skillicons.dev/icons?i=js,ts,py,kotlin,cpp,c,cs,java,react,nodejs,astro,express,mongodb,postgres,androidstudio,raspberrypi,cloudflare,aws,git,github&perline=10" />
 
-## Interests
+<br><br>
 
-Software architecture · Backend engineering · Automation · Embedded systems · Automotive electronics · Diagnostics and reverse engineering · AI-assisted development
+![ServiceNow](https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge)
+![CAN Bus](https://img.shields.io/badge/CAN_Bus-2563EB?style=for-the-badge)
+![OBD-II](https://img.shields.io/badge/OBD--II-9333EA?style=for-the-badge)
+
+
+</div>
+
+## 🔥 GitHub Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Amurdock6&theme=tokyo-night&hide_border=true&area=true"/>
+
+**Always building. Always tinkering.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:2563eb,100:9333ea&height=100&section=footer"/>
+
+</div>
